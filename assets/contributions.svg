@@ -373,6 +373,7 @@
 <rect x="1062.0" y="117" width="14" height="14" rx="3" fill="#285963"/>
 <rect x="1062.0" y="135" width="14" height="14" rx="3" fill="#233746"/>
 <rect x="1062.0" y="153" width="14" height="14" rx="3" fill="#233746"/>
+<rect x="1062.0" y="171" width="14" height="14" rx="3" fill="#233746"/>
 <text x="74.0" y="72" fill="#aac0c8" font-size="15" font-weight="400" text-anchor="start">déc.</text>
 <text x="131.0" y="72" fill="#aac0c8" font-size="15" font-weight="400" text-anchor="start">janv.</text>
 <text x="226.0" y="72" fill="#aac0c8" font-size="15" font-weight="400" text-anchor="start">févr.</text>
